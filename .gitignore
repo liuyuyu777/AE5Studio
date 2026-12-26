@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+
+# 运行/打包产物
+*.log
+*.tmp
+windows/boot_logo.raw
+windows/bootanim.bin
+windows/AE5Studio.log
+windows/status.json
+build/
+dist/
+*.spec
+
+# 固件包 / 厂商二进制（仓库不包含）
+*.BIN
+*.bin
+*.apk
+
+# 本地环境
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
